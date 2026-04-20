@@ -12,6 +12,8 @@ pinned: false
 
 > A full-stack portfolio project: self-hosted OCR backend powered by **General OCR Theory (GOT-OCR 2.0)**, a 580M-param vision-language model trained end-to-end for document understanding.
 
+### 🔗 [Live Demo →  https://huggingface.co/spaces/Sam20202/GLMOCR_Text_extraction](https://huggingface.co/spaces/Sam20202/GLMOCR_Text_extraction)
+
 ---
 
 ## What is GOT-OCR 2.0?
